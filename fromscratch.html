@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="A page about hiking, preparing for a day on the trail, and caring for the outdoors.">
+    <title>Hiking | Blake Dunn</title>
+    <link rel="stylesheet" href="css/fromscratch.css">
+</head>
+<body id="top">
+    <header class="site-header">
+        <nav class="site-nav" aria-label="Main navigation">
+            <a href="index.html">Résumé</a>
+            <a href="fromscratch.html" aria-current="page">Hiking</a>
+            <a href="webapp.html">Web App</a>
+        </nav>
+        <div class="hero">
+            <p class="eyebrow">A favorite way to get outside</p>
+            <h1>Hiking</h1>
+            <p class="hero-copy">For me, a good hike is a chance to slow down, take in the view, and enjoy being outdoors.</p>
+            <a class="jump-link" href="#trail-notes">See why trail care matters <span aria-hidden="true">↓</span></a>
+        </div>
+    </header>
+
+    <main>
+        <section class="intro content-width" aria-labelledby="why-hike">
+            <div>
+                <p class="eyebrow">Why I like hiking</p>
+                <h2 id="why-hike">Enjoy the trail, not just the destination</h2>
+                <p>Some hikes lead to a summit or a lake. Others are just a quiet walk through the trees. I like that every trail gives me a reason to get outside, notice the scenery, and take a break from the usual routine.</p>
+            </div>
+            <figure class="trail-photo">
+                <img src="assets/img/IMG_4341.jpeg" alt="A hiker walking a narrow trail through a forest">
+                <figcaption>Hiking through a forest</figcaption>
+            </figure>
+        </section>
+
+        <section class="planning-section" aria-labelledby="planning-heading">
+            <div class="content-width">
+                <p class="eyebrow">Routines</p>
+                <h2 id="planning-heading">What I do before a hike</h2>
+                <ol class="checklist">
+                    <li><strong>Pick a trail.</strong> Check its distance, elevation, current conditions, and the forecast.
+                        <ul>
+                            <li>Choose a route that fits the group and the time you have.</li>
+                            <li>Download a map and let someone know where you’re going.</li>
+                        </ul>
+                    </li>
+                    <li><strong>Pack what you need.</strong> Bring water, snacks, an extra layer, and a way to find your route.
+                        <ul>
+                            <li>A small first-aid kit and sun protection are useful, too.</li>
+                            <li>Bring a bag for any trash so you can take it back with you.</li>
+                        </ul>
+                    </li>
+                    <li><strong>Go at a comfortable pace.</strong> Leave enough time for breaks, and turn back if the weather or trail conditions change.</li>
+                </ol>
+            </div>
+        </section>
+
+        <section class="video-section content-width" aria-labelledby="video-heading">
+            <p class="eyebrow">A little planning goes a long way</p>
+            <h2 id="video-heading">Planning a hike</h2>
+            <p>Here’s a short REI Co-op video with tips for choosing and preparing for a destination hike.</p>
+            <div class="video-frame">
+                <iframe src="https://www.youtube-nocookie.com/embed/0eUAmzCAmy8" title="How to Plan a Destination Hike by REI Co-op" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+            </div>
+        </section>
+
+        <section class="tableau-section" id="trail-notes" aria-labelledby="trail-notes-heading">
+            <div class="content-width">
+                <p class="eyebrow">Taking care of the outdoors</p>
+                <h2 id="trail-notes-heading">Leave the trail as you found it</h2>
+                <p class="environment-copy">The places we hike depend on healthy forests, water, and wildlife. Climate change can affect all three. The dashboard below shows some of those changes and why it matters to protect the outdoors. On the trail, I try to stick to marked paths, give wildlife space, and take my trash home.</p>
+                <h3 class="dashboard-title">Tracking Climate Change</h3>
+                <div class="tableauScale" id="tableauScale1796700214350">
+                <div class="tableauPlaceholder" id="viz1796700214350" style="position: relative; width: 1500px; height: 927px;">
+                    <noscript>
+                        <a href="https://public.tableau.com/views/TrackingClimateChange-1sttry/Dashboard1">
+                            <img alt="Tracking Climate Change dashboard" src="https://public.tableau.com/static/images/Tr/TrackingClimateChange-1sttry/Dashboard1/1_rss.png" style="border: none; width: 100%;">
+                        </a>
+                    </noscript>
+                    <object class="tableauViz" style="display:none;">
+                        <param name="host_url" value="https%3A%2F%2Fpublic.tableau.com%2F">
+                        <param name="embed_code_version" value="3">
+                        <param name="site_root" value="">
+                        <param name="name" value="TrackingClimateChange-1sttry/Dashboard1">
+                        <param name="tabs" value="no">
+                        <param name="toolbar" value="yes">
+                        <param name="static_image" value="https://public.tableau.com/static/images/Tr/TrackingClimateChange-1sttry/Dashboard1/1.png">
+                        <param name="animate_transition" value="yes">
+                        <param name="display_static_image" value="yes">
+                        <param name="display_spinner" value="yes">
+                        <param name="display_overlay" value="yes">
+                        <param name="display_count" value="yes">
+                        <param name="language" value="en-US">
+                    </object>
+                </div>
+                <script>
+                    var tableauScale = document.getElementById('tableauScale1796700214350');
+                    var tableauContainer = document.getElementById('viz1796700214350');
+                    var tableauViz = tableauContainer.getElementsByTagName('object')[0];
+                    tableauViz.style.width = '1500px';
+                    tableauViz.style.height = '927px';
+                    var tableauScaleFactor = Math.min(tableauScale.clientWidth / 1500, 0.48);
+                    tableauContainer.style.transform = 'scale(' + tableauScaleFactor + ')';
+                    tableauContainer.style.transformOrigin = 'top left';
+                    tableauScale.style.height = Math.round(927 * tableauScaleFactor) + 'px';
+                    var tableauScript = document.createElement('script');
+                    tableauScript.src = 'https://public.tableau.com/javascripts/api/viz_v1.js';
+                    tableauViz.parentNode.insertBefore(tableauScript, tableauViz);
+                </script>
+                </div>
+                <p class="dashboard-credit">Explore the interactive climate dashboard.</p>
+                <a class="back-to-top" href="#top">Back to the top ↑</a>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <p>Blake Dunn · <a href="index.html">Back to my résumé</a> · <a href="webapp.html">Visit the web app</a></p>
+    </footer>
+</body>
+</html>
